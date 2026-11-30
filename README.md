@@ -44,8 +44,8 @@ Sistema integral de gestión para una clínica odontológica desarrollado con **
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com/MarcosMartinezB/Dental-Simase-Ing-Software.git
-   cd Dental-Simase-Ing-Software
+   git clone https://github.com/MarcosMartinezB/dental-simase-django.git
+   cd dental-simase-django
    ```
 2. **Crear y activar entorno virtual:**
    ```bash
@@ -100,8 +100,8 @@ Comprehensive dental clinic management web application built with **Python**, **
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/MarcosMartinezB/Dental-Simase-Ing-Software.git
-   cd Dental-Simase-Ing-Software
+   git clone https://github.com/MarcosMartinezB/dental-simase-django.git
+   cd dental-simase-django
    ```
 2. **Create and activate a virtual environment:**
    ```bash
